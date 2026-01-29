@@ -1,0 +1,7 @@
+{
+  "name": "The 4 Stories Café",
+  "description": "A modern, warm, and inviting website for 'The 4 Stories' café, featuring menu displays, online table booking, and a professional gallery.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
